@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Water Gun</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container glass">
+        <h1 class="title">Snake <span class="emoji">🐍</span> Water <span class="emoji">💧</span> Gun <span class="emoji">🔫</span></h1>
+        
+        <div class="score-board glass-panel">
+            <div class="score-badge">
+                <span>You</span>
+                <span id="user-score" class="score">0</span>
+            </div>
+            <div class="vs">VS</div>
+            <div class="score-badge">
+                <span>Computer</span>
+                <span id="comp-score" class="score">0</span>
+            </div>
+        </div>
+
+        <div class="status-board">
+            <p id="user-choice">You: <span class="waiting">Waiting...</span></p>
+            <p id="comp-choice">Computer: <span class="waiting">Waiting...</span></p>
+            <h2 id="result-text">Make Your Move!</h2>
+        </div>
+
+        <div class="controls">
+            <button class="game-btn snake-btn" onclick="play(1)">
+                <img src="snake.png" alt="Snake" />
+            </button>
+            <button class="game-btn water-btn" onclick="play(-1)">
+                <img src="water.png" alt="Water" />
+            </button>
+            <button class="game-btn gun-btn" onclick="play(0)">
+                <img src="gun.png" alt="Gun" />
+            </button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
